@@ -21,6 +21,7 @@ test("renders the portfolio foundation", async () => {
   assert.match(html, /<h1[^>]*>.*Clear products/s);
   assert.match(html, /Selected work/);
   assert.match(html, /Luxury E-commerce Redesign/);
-  assert.match(html, /mailto:hello@alexmorgan\.design/);
+  assert.match(html, /mailto:alexandrkarb@gmail\.com/);
+  assert.match(html, /data-morphing-wordmark/);
   assert.doesNotMatch(html, /codex-preview|react-loading-skeleton/);
 });

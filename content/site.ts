@@ -1,16 +1,16 @@
 import type { NavigationItem } from "@/types/content";
 
 export const site = {
-  name: "Alex Morgan",
-  monogram: "AM",
+  name: "Alexandr Karbyshev",
+  monogram: "ALEXANDR KARBYSHEV",
   role: "Product designer",
   city: "Almaty, Kazakhstan",
-  email: "hello@alexmorgan.design",
-  telegram: "https://t.me/alexmorgan",
-  linkedin: "https://www.linkedin.com/",
+  email: "alexandrkarb@gmail.com",
+  telegram: "https://t.me/ntrglcrn",
+  instagram: "https://instagram.com/ntrglcrnn",
   socials: [
-    { label: "Telegram", href: "https://t.me/alexmorgan" },
-    { label: "LinkedIn", href: "https://www.linkedin.com/" },
+    { label: "Telegram", href: "https://t.me/ntrglcrn" },
+    { label: "Instagram", href: "https://www.instagram.com/ntrglcrnn" },
   ],
   availability: "Available for selected product collaborations",
   ui: {
@@ -25,7 +25,7 @@ export const site = {
     { label: "Contact", href: "#contact" },
   ] satisfies NavigationItem[],
   seo: {
-    title: "Alex Morgan — Product Designer",
+    title: "Alexandr Karbyshev — Product Designer",
     description:
       "Independent product designer shaping clear commerce experiences and scalable design systems.",
   },

@@ -1,19 +1,75 @@
 "use client";
 
-import { useCallback, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { site } from "@/content/site";
 import { Container } from "@/components/ui/Container";
+import { prefersReducedMotion } from "@/lib/animations";
 import { MobileMenu } from "./MobileMenu";
+
+gsap.registerPlugin(ScrollTrigger);
 
 export function Header() {
   const [open, setOpen] = useState(false);
+  const headerRef = useRef<HTMLElement>(null);
+  const wordmarkRef = useRef<HTMLAnchorElement>(null);
   const triggerRef = useRef<HTMLButtonElement>(null);
   const closeMenu = useCallback(() => setOpen(false), []);
 
+  useEffect(() => {
+    if (!headerRef.current || !wordmarkRef.current || prefersReducedMotion()) {
+      return;
+    }
+
+    const media = gsap.matchMedia();
+    const context = gsap.context(() => {
+      media.add("(min-width: 768px)", () => {
+        const header = headerRef.current;
+        const wordmark = wordmarkRef.current;
+        if (!header || !wordmark) return;
+
+        gsap.to(wordmark, {
+          scale: () =>
+            13 / Number.parseFloat(getComputedStyle(wordmark).fontSize),
+          y: () => {
+            const style = getComputedStyle(wordmark);
+            const scale = 13 / Number.parseFloat(style.fontSize);
+            const targetTop =
+              (header.offsetHeight -
+                Number.parseFloat(style.lineHeight) * scale) /
+              2;
+            return targetTop - Number.parseFloat(style.top);
+          },
+          ease: "none",
+          force3D: true,
+          scrollTrigger: {
+            trigger: document.documentElement,
+            start: "top top",
+            end: "+=240",
+            scrub: 0.35,
+            invalidateOnRefresh: true,
+          },
+        });
+      });
+    }, headerRef);
+
+    return () => {
+      media.revert();
+      context.revert();
+    };
+  }, []);
+
   return (
-    <header className="site-header">
+    <header ref={headerRef} className="site-header">
       <Container className="site-header__inner">
-        <a className="wordmark" href="#top" aria-label={site.name}>
+        <a
+          ref={wordmarkRef}
+          className="wordmark"
+          href="#top"
+          aria-label={site.name}
+          data-morphing-wordmark
+        >
           {site.monogram}
         </a>
         <nav className="desktop-nav" aria-label={site.ui.menuTitle}>
