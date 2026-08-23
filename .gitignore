@@ -39,3 +39,7 @@ yarn-error.log*
 /outputs/
 /work/
 *.tsbuildinfo
+
+# local QA artifacts
+/.qa/
+/design-qa.md
