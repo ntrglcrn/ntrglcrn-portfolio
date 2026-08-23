@@ -29,13 +29,23 @@ test("renders the portfolio foundation", async () => {
   assert.doesNotMatch(html, /codex-preview|react-loading-skeleton/);
 });
 
-test("renders a project case", async () => {
+test("renders the case narrative", async () => {
+  const response = await render("/work/product-attribute-management");
+  assert.equal(response.status, 200);
+  const html = await response.text();
+  assert.match(html, /Commerce CMS/);
+  assert.match(html, /Карта продукта/);
+  assert.match(html, /Commerce Design System/);
+  assert.match(html, /Следующий кейс/);
+});
+
+test("ends the narrative with an unpublished project", async () => {
   const response = await render("/work/viled-commerce-experience");
   assert.equal(response.status, 200);
   const html = await response.text();
-  assert.match(html, /Кейс/);
-  assert.match(html, /Ключевые решения/);
-  assert.match(html, /Commerce Design System/);
+  assert.match(html, /Product Vision мобильного приложения/);
+  assert.match(html, /скоро/);
+  assert.doesNotMatch(html, /href="\/work\/product-vision/);
 });
 
 test("renders a Russian not-found page", async () => {
