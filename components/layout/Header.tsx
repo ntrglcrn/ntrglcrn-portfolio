@@ -63,10 +63,11 @@ export function Header() {
   return (
     <header ref={headerRef} className="site-header">
       <Container className="site-header__inner">
+        {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
         <a
           ref={wordmarkRef}
           className="wordmark"
-          href="#top"
+          href="/"
           aria-label={site.name}
           data-morphing-wordmark
         >
