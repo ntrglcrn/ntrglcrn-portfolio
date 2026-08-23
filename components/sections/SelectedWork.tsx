@@ -40,8 +40,7 @@ export function SelectedWork() {
                   </p>
                   <p className="project__description">{project.description}</p>
                 </div>
-                {/* Project routes will be connected in the next stage. */}
-                <a className="project__cta" href="#contact">
+                <a className="project__cta" href={`/work/${project.slug}`}>
                   {home.work.projectCta}
                   <span aria-hidden="true">↗</span>
                 </a>

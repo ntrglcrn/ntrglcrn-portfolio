@@ -1,12 +1,14 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-async function render() {
+async function render(path = "/") {
   const workerUrl = new URL("../dist/server/index.js", import.meta.url);
   workerUrl.searchParams.set("test", `${process.pid}-${Date.now()}`);
   const { default: worker } = await import(workerUrl.href);
   return worker.fetch(
-    new Request("http://localhost/", { headers: { accept: "text/html" } }),
+    new Request(`http://localhost${path}`, {
+      headers: { accept: "text/html" },
+    }),
     {
       ASSETS: { fetch: async () => new Response("Not found", { status: 404 }) },
     },
@@ -24,4 +26,13 @@ test("renders the portfolio foundation", async () => {
   assert.match(html, /mailto:alexandrkarb@gmail\.com/);
   assert.match(html, /data-morphing-wordmark/);
   assert.doesNotMatch(html, /codex-preview|react-loading-skeleton/);
+});
+
+test("renders a project case", async () => {
+  const response = await render("/work/luxury-commerce-redesign");
+  assert.equal(response.status, 200);
+  const html = await response.text();
+  assert.match(html, /Case study/);
+  assert.match(html, /Selected decisions/);
+  assert.match(html, /Commerce Design System/);
 });
