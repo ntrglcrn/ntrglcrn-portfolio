@@ -6,7 +6,7 @@ export const projects: Project[] = [
     title: "Commerce CMS",
     category: "Внутренняя платформа для commerce-команд",
     year: "Недавно",
-    image: "/images/project-attributes-cover.jpg",
+    image: "/images/commerce-cms-cover.jpg",
     description:
       "Как мы собрали внутреннюю CMS, в которой работа с каталогом не превращается в работу с базой данных.",
     role: "Product Designer",
@@ -28,7 +28,7 @@ export const projects: Project[] = [
         current: "Атрибуты",
         modules: ["Контент", "Атрибуты", "Маркетинг", "Каталог", "Заказы"],
         image: {
-          src: "/images/project-attributes-cover.jpg",
+          src: "/images/commerce-cms-cover.jpg",
           alt: "Карта Commerce CMS и модуль Attribute Management",
         },
       },
