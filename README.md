@@ -15,10 +15,17 @@ npm run dev
 npm run lint
 npm run typecheck
 npm run build
+npm test
 ```
 
 Инструкция по замене текстов, контактов, проектов, цветов и шрифтов находится в [`content/README.md`](content/README.md).
 
-## Следующие этапы
+## Деплой в Cloudflare Workers
 
-Отдельные страницы проектов, About и Contact, CMS, фильтры, переходы между страницами и расширенные медиа намеренно не входят в эту версию.
+Проект собирается Vinext в Cloudflare Worker и статические ассеты; отдельный сервер, база данных и переменные окружения не требуются.
+
+```bash
+npm run deploy
+```
+
+Команда собирает проект и запускает `wrangler deploy`. При первом запуске выполните `npx wrangler login` и подтвердите доступ к нужному Cloudflare account. Wrangler опубликует Worker `ntrglcrn-portfolio` и выведет публичный URL `*.workers.dev`.
