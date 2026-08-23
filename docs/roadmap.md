@@ -21,9 +21,9 @@ new infrastructure, or editorial polish.
 
 Goal: a working public URL from `main` with the existing usable homepage.
 
-1. **Verify production deployment path.** Confirm the configured OpenAI Sites /
-   Cloudflare project accepts this repository's build output and configure the
-   production deployment from `main`.
+1. **Verify production deployment path.** Confirm the configured Cloudflare
+   Worker accepts this repository's build output and configure the production
+   deployment from `main`.
    - Done when a public HTTPS URL serves `/` with status 200.
 
 2. **Run the release gate on the deployed build.** Run `npm run lint`,
