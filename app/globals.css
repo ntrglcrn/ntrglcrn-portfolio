@@ -347,6 +347,9 @@ button:focus-visible {
   display: grid;
   gap: clamp(5rem, 10vw, 10rem);
 }
+.project > a {
+  display: block;
+}
 .project__media {
   overflow: hidden;
   aspect-ratio: 3 / 2;
