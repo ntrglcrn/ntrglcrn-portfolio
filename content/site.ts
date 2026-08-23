@@ -3,8 +3,8 @@ import type { NavigationItem } from "@/types/content";
 export const site = {
   name: "Alexandr Karbyshev",
   monogram: "ALEXANDR KARBYSHEV",
-  role: "Product Designer · E-commerce & complex digital products",
-  city: "Almaty, Kazakhstan",
+  role: "Product Designer · e-commerce и сложные цифровые продукты",
+  city: "Алматы, Казахстан",
   email: "alexandrkarb@gmail.com",
   telegram: "https://t.me/ntrglcrn",
   instagram: "https://instagram.com/ntrglcrnn",
@@ -12,21 +12,21 @@ export const site = {
     { label: "Telegram", href: "https://t.me/ntrglcrn" },
     { label: "Instagram", href: "https://www.instagram.com/ntrglcrnn" },
   ],
-  availability: "Available for selected product collaborations",
+  availability: "Открыт к избранным продуктовым коллаборациям",
   ui: {
-    skipToContent: "Skip to content",
-    openMenu: "Open menu",
-    closeMenu: "Close menu",
-    menuTitle: "Navigation",
+    skipToContent: "К содержимому",
+    openMenu: "Открыть меню",
+    closeMenu: "Закрыть меню",
+    menuTitle: "Навигация",
   },
   navigation: [
-    { label: "Work", href: "#work" },
-    { label: "About", href: "#about" },
-    { label: "Contact", href: "#contact" },
+    { label: "Работы", href: "#work" },
+    { label: "Обо мне", href: "#about" },
+    { label: "Контакты", href: "#contact" },
   ] satisfies NavigationItem[],
   seo: {
-    title: "Alexandr Karbyshev — Senior Product Designer",
+    title: "Александр Карбышев — Senior Product Designer",
     description:
-      "Product designer focused on e-commerce, complex digital products, and scalable design systems.",
+      "Product Designer, специализирующийся на e-commerce, сложных цифровых продуктах и масштабируемых дизайн-системах.",
   },
 } as const;

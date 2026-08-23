@@ -1,20 +1,20 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Instrument_Serif } from "next/font/google";
+import { Lora, Manrope } from "next/font/google";
 import { headers } from "next/headers";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { site } from "@/content/site";
 import "./globals.css";
 
-const geistSans = Geist({
+const manrope = Manrope({
   variable: "--font-geist-sans",
-  subsets: ["latin"],
+  subsets: ["cyrillic", "latin"],
 });
 
-const instrumentSerif = Instrument_Serif({
+const lora = Lora({
   variable: "--font-instrument-serif",
-  subsets: ["latin"],
-  weight: "400",
+  subsets: ["cyrillic", "latin"],
+  weight: ["400"],
   style: ["normal", "italic"],
 });
 
@@ -52,8 +52,14 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
-      className={`${geistSans.variable} ${instrumentSerif.variable}`}
+      lang="ru"
+      className={`${manrope.variable} ${lora.variable}`}
+      style={
+        {
+          "--font-geist-sans": manrope.style.fontFamily,
+          "--font-instrument-serif": lora.style.fontFamily,
+        } as React.CSSProperties
+      }
     >
       <body>
         <a className="skip-link" href="#main-content">

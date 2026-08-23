@@ -1,30 +1,30 @@
 export const home = {
   hero: {
-    eyebrow: "Senior Product Designer · E-commerce",
-    title: ["Product design", "for complex", "commerce."],
+    eyebrow: "Senior Product Designer · e-commerce",
+    title: ["Продуктовый дизайн", "для сложных", "commerce-систем."],
     description:
-      "I design customer journeys, operational tools, and design systems for complex digital products.",
-    scrollLabel: "Scroll to explore",
+      "Проектирую клиентские сценарии, операционные инструменты и дизайн-системы для сложных цифровых продуктов.",
+    scrollLabel: "Листайте, чтобы узнать больше",
   },
   intro: {
-    label: "Profile / 01",
-    text: "I work from product problems to production details—making complex commerce experiences useful for customers, operators, and the teams that build them.",
-    linkLabel: "Start a conversation",
+    label: "Профиль / 01",
+    text: "Работаю от продуктовой задачи до деталей реализации — делаю сложные commerce-сценарии понятными клиентам, операторам и командам разработки.",
+    linkLabel: "Начать разговор",
   },
   work: {
-    label: "Selected work / 02",
-    title: "Selected commerce and product systems work.",
-    projectCta: "Discuss this project",
+    label: "Избранные работы / 02",
+    title: "Проекты в commerce и продуктовых системах.",
+    projectCta: "Обсудить проект",
   },
   contact: {
-    label: "Contact / 03",
-    title: "Building a complex product that needs clarity?",
-    emailLabel: "Write an email",
-    socialLabel: "Or connect on Telegram",
+    label: "Контакты / 03",
+    title: "Создаёте сложный продукт, которому нужна ясность?",
+    emailLabel: "Написать письмо",
+    socialLabel: "Или связаться в Telegram",
   },
   footer: {
-    note: "Product design for commerce and complex systems.",
-    backToTop: "Back to top",
-    copyright: "All rights reserved.",
+    note: "Продуктовый дизайн для commerce и сложных систем.",
+    backToTop: "Наверх",
+    copyright: "Все права защищены.",
   },
 } as const;

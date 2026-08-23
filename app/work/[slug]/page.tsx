@@ -25,36 +25,36 @@ export default async function CasePage({ params }: Props) {
 
   const next = projects.find(({ slug }) => slug === project.nextProject);
   const sections = [
-    ["Overview", project.overview],
-    ["Problem", project.problem],
-    ["Context", project.context],
-    ["Solution", project.solution],
-    ["Result / impact", project.result],
+    ["Обзор", project.overview],
+    ["Проблема", project.problem],
+    ["Контекст", project.context],
+    ["Решение", project.solution],
+    ["Результат / эффект", project.result],
   ].filter((section): section is [string, string] => Boolean(section[1]));
 
   return (
     <main id="main-content" className="case">
       <Container className="case-hero">
-        <p className="case-kicker">Case study · {project.year}</p>
+        <p className="case-kicker">Кейс · {project.year}</p>
         <h1>{project.title}</h1>
         <p className="case-summary">{project.description}</p>
         {(project.role || project.company || project.scope) && (
           <dl className="case-meta">
             {project.role && (
               <div>
-                <dt>Role</dt>
+                <dt>Роль</dt>
                 <dd>{project.role}</dd>
               </div>
             )}
             {project.company && (
               <div>
-                <dt>Company / product</dt>
+                <dt>Компания / продукт</dt>
                 <dd>{project.company}</dd>
               </div>
             )}
             {project.scope && (
               <div>
-                <dt>Scope</dt>
+                <dt>Объём работы</dt>
                 <dd>{project.scope.join(" · ")}</dd>
               </div>
             )}
@@ -83,7 +83,7 @@ export default async function CasePage({ params }: Props) {
 
         {project.decisions?.length ? (
           <section className="case-text">
-            <h2>Selected decisions</h2>
+            <h2>Ключевые решения</h2>
             <ol>
               {project.decisions.map((decision) => (
                 <li key={decision}>{decision}</li>
@@ -93,7 +93,7 @@ export default async function CasePage({ params }: Props) {
         ) : null}
 
         {project.metrics?.length ? (
-          <section className="case-metrics" aria-label="Project impact">
+          <section className="case-metrics" aria-label="Влияние проекта">
             {project.metrics.map((metric) => (
               <div key={metric.label}>
                 <strong>{metric.value}</strong>
@@ -125,7 +125,7 @@ export default async function CasePage({ params }: Props) {
 
       {next && (
         <Container className="case-next">
-          <p>Next project</p>
+          <p>Следующий проект</p>
           <a href={`/work/${next.slug}`}>
             {next.title}
             <span aria-hidden="true">→</span>

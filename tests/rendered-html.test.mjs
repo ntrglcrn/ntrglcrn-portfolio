@@ -20,8 +20,9 @@ test("renders the portfolio foundation", async () => {
   const response = await render();
   assert.equal(response.status, 200);
   const html = await response.text();
-  assert.match(html, /<h1[^>]*>.*Product design/s);
-  assert.match(html, /Selected work/);
+  assert.match(html, /<html[^>]*lang="ru"/);
+  assert.match(html, /<h1[^>]*>.*Продуктовый дизайн/s);
+  assert.match(html, /Избранные работы/);
   assert.match(html, /Viled Commerce Experience/);
   assert.match(html, /mailto:alexandrkarb@gmail\.com/);
   assert.match(html, /data-morphing-wordmark/);
@@ -32,7 +33,13 @@ test("renders a project case", async () => {
   const response = await render("/work/viled-commerce-experience");
   assert.equal(response.status, 200);
   const html = await response.text();
-  assert.match(html, /Case study/);
-  assert.match(html, /Selected decisions/);
+  assert.match(html, /Кейс/);
+  assert.match(html, /Ключевые решения/);
   assert.match(html, /Commerce Design System/);
+});
+
+test("renders a Russian not-found page", async () => {
+  const response = await render("/work/missing");
+  assert.equal(response.status, 404);
+  assert.match(await response.text(), /Страница не найдена/);
 });

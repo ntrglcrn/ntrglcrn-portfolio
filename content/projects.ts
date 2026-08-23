@@ -4,38 +4,38 @@ export const projects: Project[] = [
   {
     slug: "viled-commerce-experience",
     title: "Viled Commerce Experience",
-    category: "E-commerce product design",
-    year: "Recent",
+    category: "Продуктовый дизайн для e-commerce",
+    year: "Недавно",
     image: "/images/project-commerce-cover.jpg",
     description:
-      "Clearer product discovery and purchase journeys across Viled’s desktop and mobile storefronts.",
+      "Понятный поиск товаров и покупательские сценарии в desktop- и mobile-витринах Viled.",
     // TODO: Verify exact title, dates, team composition, and ownership boundaries.
     role: "Product Designer",
     company: "Viled",
-    scope: ["PLP and PDP", "Purchase journey", "Mobile commerce", "Design handoff"],
+    scope: ["PLP и PDP", "Покупательский сценарий", "Mobile commerce", "Передача в разработку"],
     overview:
-      "Viled’s product discovery, evaluation, and purchase experience needed to work as one commerce system. I focused on the journey from product listing pages to product detail and mobile purchase flows, treating production behaviour—not isolated ideal-state screens—as the design output.",
+      "Поиск, оценка и покупка товаров в Viled должны были работать как единая commerce-система. Я сфокусировался на пути от листинга к карточке товара и мобильной покупке, рассматривая поведение в продукте, а не отдельные идеальные экраны, как результат дизайна.",
     context:
-      "The storefront had to support varied catalogue content, responsive use, commercial priorities, and an existing engineering environment. Changes needed to improve customer clarity while remaining reusable enough to support new products and future iterations.",
+      "Витрина должна была поддерживать разнообразный каталог, адаптивные сценарии, коммерческие приоритеты и существующую инженерную среду. Изменения должны были сделать путь клиента понятнее и оставаться пригодными для новых товаров и итераций.",
     problem:
-      "Customers needed to compare products, understand the information that mattered, and move toward purchase without losing context. PLP, PDP, and mobile interactions could not be solved independently because uncertainty created in one step carried into the next.",
+      "Клиентам нужно было сравнивать товары, понимать важную информацию и двигаться к покупке, не теряя контекст. PLP, PDP и мобильные взаимодействия нельзя было решать по отдельности: неопределённость на одном шаге переходила на следующий.",
     decisions: [
-      "Made the PLP useful for comparison by prioritising the few product signals that help customers decide what deserves a closer look, rather than loading every available attribute into each card.",
-      "Structured the PDP as a decision sequence: product identity, choice, availability, delivery, and the primary action stay prominent; supporting information appears when it becomes useful.",
-      "Kept interaction logic continuous between listing, detail, and purchase states so moving deeper into the journey did not require customers to relearn familiar controls.",
-      "Treated mobile as a primary purchase context, with reachable actions, readable product information, and deliberate disclosure of secondary detail.",
-      "Specified responsive states, content variation, and edge cases with engineering before handoff became a collection of one-off implementation decisions.",
+      "Сделал PLP удобной для сравнения: в карточках остались сигналы, которые помогают понять, какой товар стоит изучить, вместо всех доступных атрибутов.",
+      "Выстроил PDP как последовательность решений: товар, выбор варианта, наличие, доставка и основное действие остаются заметными; дополнительная информация появляется в нужный момент.",
+      "Сохранил логику взаимодействия между листингом, карточкой и покупкой, чтобы переход по сценарию не требовал заново осваивать знакомые контролы.",
+      "Рассматривал мобильный интерфейс как основной контекст покупки: доступные действия, читаемая информация о товаре и осознанное раскрытие второстепенных деталей.",
+      "До передачи в разработку описал вместе с инженерами адаптивные состояния, вариативность контента и пограничные случаи, чтобы избежать разовых решений на реализации.",
     ],
     solution:
-      "I reframed the storefront around product evaluation and purchase confidence. The resulting patterns connected PLP and PDP priorities, clarified product and variant information, and gave engineering explicit behaviour for mobile, responsive, and non-ideal content states.",
+      "Я выстроил витрину вокруг оценки товара и уверенности в покупке. Паттерны связали приоритеты PLP и PDP, прояснили информацию о товаре и вариантах, а разработка получила явные правила для мобильных, адаптивных и неидеальных контентных состояний.",
     // TODO: Add approved conversion, usability, task-success, or release evidence.
     result:
-      "The work established a more coherent commerce foundation across discovery and purchase: clearer product evaluation, stronger continuity between PLP and PDP, and reusable product decisions that design and engineering could apply beyond one screen.",
+      "Работа заложила более цельную основу commerce-сценария: понятную оценку товара, последовательность между PLP и PDP и переиспользуемые продуктовые решения для дизайна и разработки за пределами одного экрана.",
     images: [
       {
         src: "/images/project-commerce-cover.jpg",
-        alt: "Placeholder cover for the Viled commerce experience case study",
-        caption: "Placeholder image — replace with approved project screens.",
+        alt: "Обложка кейса Viled Commerce Experience",
+        caption: "Изображение-заполнитель — заменить утверждёнными экранами проекта.",
       },
     ],
     nextProject: "commerce-design-system",
@@ -43,39 +43,39 @@ export const projects: Project[] = [
   {
     slug: "commerce-design-system",
     title: "Commerce Design System",
-    category: "Cross-platform design systems",
-    year: "Recent",
+    category: "Кроссплатформенные дизайн-системы",
+    year: "Недавно",
     image: "/images/project-design-system-cover.jpg",
     description:
-      "Shared tokens and component foundations for consistent commerce products across web, iOS, and Android.",
+      "Общие токены и компонентная основа для консистентных commerce-продуктов в web, iOS и Android.",
     // TODO: Verify exact title, dates, team composition, and ownership boundaries.
     role: "Product Designer",
     // TODO: Add the approved company or product name if it can be published.
-    company: "Commerce platform",
-    scope: ["Design tokens", "Figma and Tokens Studio", "Component foundations", "Cross-platform handoff"],
+    company: "Commerce-платформа",
+    scope: ["Дизайн-токены", "Figma и Tokens Studio", "Компонентная основа", "Кроссплатформенная передача"],
     overview:
-      "Commerce products were being designed and implemented across web, iOS, and Android. I worked on a shared foundation that could reduce repeated decisions and keep the experience coherent without pretending every platform should look or behave identically.",
+      "Commerce-продукты проектировались и реализовывались для web, iOS и Android. Я работал над общей основой, которая уменьшает количество повторных решений и сохраняет целостность опыта, не заставляя платформы выглядеть и работать одинаково.",
     context:
-      "The system had to support active product delivery, make decisions legible in Figma and code, and respect native platform conventions. A library that looked complete in design files but was disconnected from production would only create another source of truth.",
+      "Система должна была поддерживать активную продуктовую разработку, делать решения понятными в Figma и коде и учитывать нативные конвенции платформ. Библиотека, полная в дизайн-файлах, но оторванная от продакшена, стала бы ещё одним источником правды.",
     problem:
-      "Recurring interface decisions were being solved more than once. Similar patterns could diverge between teams or platforms, increasing design and development work and making the customer experience less predictable.",
+      "Повторяющиеся интерфейсные решения принимались заново. Похожие паттерны расходились между командами и платформами, увеличивая объём дизайна и разработки и делая клиентский опыт менее предсказуемым.",
     decisions: [
-      "Defined a practical token structure for shared colour, typography, spacing, radius, and other recurring visual decisions instead of encoding local exceptions as new system concepts.",
-      "Used Figma and Tokens Studio to make foundational values reusable and reviewable, giving design and engineering a clearer common language.",
-      "Separated shared product intent from platform expression: hierarchy, meaning, and interaction logic stayed consistent while web, iOS, and Android could use appropriate native patterns.",
-      "Defined component states, content rules, and responsive or platform-specific behaviour—not only default appearance—before treating a pattern as reusable.",
-      "Worked with engineers on naming, implementation constraints, and handoff so system decisions could map to production rather than end at the Figma library.",
+      "Определил практичную структуру токенов для общих цвета, типографики, отступов, радиусов и других повторяющихся визуальных решений вместо того, чтобы превращать локальные исключения в новые понятия системы.",
+      "Использовал Figma и Tokens Studio, чтобы базовые значения было удобно переиспользовать и обсуждать, а у дизайна и разработки появился более ясный общий язык.",
+      "Отделил общий продуктовый замысел от выражения на платформе: иерархия, смысл и логика взаимодействия оставались консистентными, а web, iOS и Android использовали подходящие нативные паттерны.",
+      "Прежде чем признать паттерн переиспользуемым, определил состояния компонента, правила контента и адаптивное или платформенное поведение, а не только его вид по умолчанию.",
+      "Работал с инженерами над неймингом, ограничениями реализации и передачей в разработку, чтобы системные решения доходили до продакшена, а не оставались в Figma-библиотеке.",
     ],
     solution:
-      "The system combined reusable tokens with component foundations for recurring commerce needs. It documented what should remain shared, where platform behaviour should differ, and how designers and engineers could carry the same decisions through their respective tools.",
+      "Система объединила переиспользуемые токены и компонентную основу для повторяющихся commerce-задач. Она зафиксировала, что должно быть общим, где поведение платформ различается и как дизайнеры и инженеры переносят одни решения в свои инструменты.",
     // TODO: Add approved adoption, component-coverage, delivery-time, or quality evidence.
     result:
-      "Teams gained a clearer cross-platform foundation for commerce work, reducing duplicated design and development decisions while allowing native implementation where it improved usability or maintainability.",
+      "Команды получили более ясную кроссплатформенную основу для commerce-задач: стало меньше дублирующихся решений в дизайне и разработке, при этом нативная реализация сохранялась там, где улучшала удобство или поддержку.",
     images: [
       {
         src: "/images/project-design-system-cover.jpg",
-        alt: "Placeholder cover for the commerce design system case study",
-        caption: "Placeholder image — replace with approved system documentation and implementation examples.",
+        alt: "Обложка кейса Commerce Design System",
+        caption: "Изображение-заполнитель — заменить утверждённой документацией системы и примерами реализации.",
       },
     ],
     nextProject: "product-attribute-management",
@@ -83,39 +83,39 @@ export const projects: Project[] = [
   {
     slug: "product-attribute-management",
     title: "Product Attribute Management / Commerce CMS",
-    category: "Complex commerce backoffice UX",
-    year: "Recent",
+    category: "UX сложного commerce-бэкофиса",
+    year: "Недавно",
     image: "/images/project-attributes-cover.jpg",
     description:
-      "Scalable catalogue operations for attributes, dictionaries, category rules, and complex product structures.",
+      "Масштабируемые операции с каталогом: атрибуты, словари, правила категорий и сложные структуры товаров.",
     // TODO: Verify product name, exact title, dates, users, team composition, and ownership boundaries.
     role: "Product Designer",
     // TODO: Add the approved company or product name if it can be published.
-    company: "Commerce platform",
-    scope: ["Information architecture", "Attribute library", "Category rules", "Complex product modelling"],
+    company: "Commerce-платформа",
+    scope: ["Информационная архитектура", "Библиотека атрибутов", "Правила категорий", "Моделирование сложных товаров"],
     overview:
-      "Product information is commerce infrastructure: attributes, allowed values, category requirements, and product relationships determine what teams can publish and what customers see. I designed backoffice workflows for managing that structure at scale.",
+      "Информация о товаре — это инфраструктура commerce: атрибуты, допустимые значения, требования категорий и связи товаров определяют, что команды могут публиковать и что видят клиенты. Я проектировал бэкофисные сценарии для управления этой структурой в масштабе.",
     context:
-      "The domain connected an attribute library, dictionaries of controlled values, category-level rules, and composite or non-composite products. The interface had to represent these relationships without requiring every operator to think like a data modeller.",
+      "Домен связывал библиотеку атрибутов, словари контролируемых значений, правила уровня категорий, составные и несоставные товары. Интерфейс должен был показывать эти связи, не требуя от каждого оператора мыслить как моделировщик данных.",
     problem:
-      "Users needed to create and maintain catalogue structure, understand dependencies, and make safe changes across shared data. Treating each task as a separate form would hide how one decision affected categories, products, and downstream content.",
+      "Пользователям нужно было создавать и поддерживать структуру каталога, понимать зависимости и безопасно менять общие данные. Отдельная форма для каждой задачи скрыла бы влияние одного решения на категории, товары и связанный контент.",
     decisions: [
-      "Separated attribute definitions from dictionaries so teams could manage what a property means independently from the values it may accept.",
-      "Made category rules an explicit layer showing which attributes apply, which are required, and how catalogue structure shapes product content.",
-      "Kept common concepts consistent for composite and non-composite products, revealing relationship and inheritance complexity only where the product structure required it.",
-      "Surfaced dependencies, validation, and impact at the point of change so operators could understand downstream consequences before editing shared definitions.",
-      "Worked with product and engineering to translate domain language into an information model that was usable in the interface and implementable in the underlying system.",
+      "Разделил определения атрибутов и словари, чтобы команды могли управлять смыслом свойства независимо от допустимых для него значений.",
+      "Выделил правила категорий в отдельный слой: он показывает, какие атрибуты применяются, какие обязательны и как структура каталога формирует контент товара.",
+      "Сохранил общие понятия консистентными для составных и несоставных товаров, раскрывая сложность связей и наследования только там, где этого требовала структура товара.",
+      "Показал зависимости, валидацию и влияние в момент изменения, чтобы операторы понимали последствия для связанных данных до редактирования общих определений.",
+      "Работал с продуктовой командой и инженерами, переводя язык домена в информационную модель, понятную в интерфейсе и реализуемую в системе.",
     ],
     solution:
-      "I organised the experience into understandable operational layers: reusable attributes, controlled dictionaries, category rules, and product structures. Workflows preserved context across those layers and prioritised safe editing for changes with broad catalogue impact.",
+      "Я организовал опыт в понятные операционные слои: переиспользуемые атрибуты, контролируемые словари, правила категорий и структуры товаров. Сценарии сохраняли контекст между слоями и делали безопасное редактирование приоритетом для изменений с широким влиянием на каталог.",
     // TODO: Add approved operator feedback, catalogue-throughput, error-rate, or adoption evidence.
     result:
-      "The proposed experience gave product teams a clearer, more scalable way to manage shared definitions, category requirements, and complex product structures while keeping dependencies visible.",
+      "Предложенный опыт дал продуктовым командам более понятный и масштабируемый способ управлять общими определениями, требованиями категорий и сложными структурами товаров, сохраняя зависимости видимыми.",
     images: [
       {
         src: "/images/project-attributes-cover.jpg",
-        alt: "Placeholder cover for the product attribute management case study",
-        caption: "Placeholder image — replace with approved backoffice workflow screens.",
+        alt: "Обложка кейса Product Attribute Management / Commerce CMS",
+        caption: "Изображение-заполнитель — заменить утверждёнными экранами бэкофисных сценариев.",
       },
     ],
     nextProject: "viled-commerce-experience",
