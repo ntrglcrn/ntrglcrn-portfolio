@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { home } from "@/content/home";
 import { projects } from "@/content/projects";
 import { Container } from "@/components/ui/Container";
@@ -21,7 +20,7 @@ export function SelectedWork() {
         <div className="project-list">
           {projects.map((project, index) => (
             <article className="project" key={project.slug}>
-              <Link
+              <a
                 href={`/work/${project.slug}`}
                 aria-label={`Открыть кейс: ${project.title}`}
               >
@@ -34,7 +33,7 @@ export function SelectedWork() {
                     sizes="(max-width: 768px) 100vw, 92vw"
                   />
                 </RevealMedia>
-              </Link>
+              </a>
               <RevealText className="project__body">
                 <p className="project__number">
                   {String(index + 1).padStart(2, "0")}
