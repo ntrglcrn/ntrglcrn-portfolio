@@ -20,16 +20,16 @@ test("renders the portfolio foundation", async () => {
   const response = await render();
   assert.equal(response.status, 200);
   const html = await response.text();
-  assert.match(html, /<h1[^>]*>.*Clear products/s);
+  assert.match(html, /<h1[^>]*>.*Product design/s);
   assert.match(html, /Selected work/);
-  assert.match(html, /Luxury E-commerce Redesign/);
+  assert.match(html, /Viled Commerce Experience/);
   assert.match(html, /mailto:alexandrkarb@gmail\.com/);
   assert.match(html, /data-morphing-wordmark/);
   assert.doesNotMatch(html, /codex-preview|react-loading-skeleton/);
 });
 
 test("renders a project case", async () => {
-  const response = await render("/work/luxury-commerce-redesign");
+  const response = await render("/work/viled-commerce-experience");
   assert.equal(response.status, 200);
   const html = await response.text();
   assert.match(html, /Case study/);

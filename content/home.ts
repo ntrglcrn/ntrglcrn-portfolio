@@ -1,24 +1,24 @@
 export const home = {
   hero: {
-    eyebrow: "Independent product designer · 2026",
-    title: ["Clear products", "for complex", "commerce."],
+    eyebrow: "Senior Product Designer · E-commerce",
+    title: ["Product design", "for complex", "commerce."],
     description:
-      "I turn dense systems into focused digital experiences that feel natural to use and straightforward to scale.",
+      "I design customer journeys, operational tools, and design systems for complex digital products.",
     scrollLabel: "Scroll to explore",
   },
   intro: {
     label: "Profile / 01",
-    text: "I partner with ambitious teams to clarify product strategy, shape usable interfaces, and build design systems that hold up as commerce grows.",
+    text: "I work from product problems to production details—making complex commerce experiences useful for customers, operators, and the teams that build them.",
     linkLabel: "Start a conversation",
   },
   work: {
     label: "Selected work / 02",
-    title: "Three studies in clarity, scale, and momentum.",
+    title: "Selected commerce and product systems work.",
     projectCta: "Discuss this project",
   },
   contact: {
     label: "Contact / 03",
-    title: "Have a complex product that should feel simple?",
+    title: "Building a complex product that needs clarity?",
     emailLabel: "Write an email",
     socialLabel: "Or connect on Telegram",
   },
