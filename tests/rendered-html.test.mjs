@@ -34,16 +34,16 @@ test("renders the case narrative", async () => {
   assert.equal(response.status, 200);
   const html = await response.text();
   assert.match(html, /Commerce CMS/);
-  assert.match(html, /Карта продукта/);
+  assert.match(html, /Место в системе/);
   assert.match(html, /Commerce Design System/);
-  assert.match(html, /Следующий кейс/);
+  assert.match(html, /Далее/);
 });
 
 test("ends the narrative with an unpublished project", async () => {
   const response = await render("/work/viled-commerce-experience");
   assert.equal(response.status, 200);
   const html = await response.text();
-  assert.match(html, /Product Vision мобильного приложения/);
+  assert.match(html, /Видение мобильного приложения/);
   assert.match(html, /скоро/);
   assert.doesNotMatch(html, /href="\/work\/product-vision/);
 });

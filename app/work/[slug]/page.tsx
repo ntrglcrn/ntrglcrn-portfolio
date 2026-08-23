@@ -26,7 +26,7 @@ export default async function CasePage({ params }: Props) {
   return (
     <main id="main-content" className="case">
       <Container className="case-hero">
-        <p className="case-kicker">Кейс · {project.year}</p>
+        <p className="case-kicker">Проект · {project.year}</p>
         <h1>{project.title}</h1>
         <p className="case-summary">{project.description}</p>
         {(project.role || project.company || project.scope) && (
@@ -39,13 +39,13 @@ export default async function CasePage({ params }: Props) {
             )}
             {project.company && (
               <div>
-                <dt>Компания / продукт</dt>
+                <dt>Продукт</dt>
                 <dd>{project.company}</dd>
               </div>
             )}
             {project.scope && (
               <div>
-                <dt>Объём работы</dt>
+                <dt>Зона ответственности</dt>
                 <dd>{project.scope.join(" · ")}</dd>
               </div>
             )}

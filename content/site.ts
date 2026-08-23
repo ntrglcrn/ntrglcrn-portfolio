@@ -3,7 +3,7 @@ import type { NavigationItem } from "@/types/content";
 export const site = {
   name: "Alexandr Karbyshev",
   monogram: "ALEXANDR KARBYSHEV",
-  role: "Product Designer · e-commerce и сложные цифровые продукты",
+  role: "Product Designer · e-commerce и сложные продукты",
   city: "Алматы, Казахстан",
   email: "alexandrkarb@gmail.com",
   telegram: "https://t.me/ntrglcrn",
@@ -12,7 +12,7 @@ export const site = {
     { label: "Telegram", href: "https://t.me/ntrglcrn" },
     { label: "Instagram", href: "https://www.instagram.com/ntrglcrnn" },
   ],
-  availability: "Открыт к избранным продуктовым коллаборациям",
+  availability: "Открыт к новым проектам",
   ui: {
     skipToContent: "К содержимому",
     openMenu: "Открыть меню",
@@ -27,6 +27,6 @@ export const site = {
   seo: {
     title: "Александр Карбышев — Senior Product Designer",
     description:
-      "Product Designer, специализирующийся на e-commerce, сложных цифровых продуктах и масштабируемых дизайн-системах.",
+      "Портфолио Александра Карбышева: e-commerce, внутренние продукты и дизайн-системы.",
   },
 } as const;

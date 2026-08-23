@@ -3,10 +3,10 @@ import type { CaseBlock, CaseImage, NextProject } from "@/types/content";
 import { Container } from "@/components/ui/Container";
 
 const labels = {
-  overview: "Обзор",
+  overview: "О проекте",
   context: "Контекст",
-  problem: "Проблема",
-  result: "Результат / эффект",
+  problem: "Задача",
+  result: "Итог",
 } as const;
 
 function Media({ image }: { image: CaseImage }) {
@@ -47,7 +47,7 @@ export function CaseBlocks({ blocks }: { blocks?: CaseBlock[] }) {
             <section className="product-map" key={block.type}>
               <Container>
                 <div className="product-map__header">
-                  <p>Карта продукта</p>
+                  <p>Место в системе</p>
                   <h2>{block.title}</h2>
                 </div>
                 {block.image && <Media image={block.image} />}
@@ -58,7 +58,7 @@ export function CaseBlocks({ blocks }: { blocks?: CaseBlock[] }) {
                       key={module}
                     >
                       {module}
-                      {module === block.current && <span>Текущий модуль</span>}
+                      {module === block.current && <span>Этот модуль</span>}
                     </li>
                   ))}
                 </ul>
@@ -130,7 +130,7 @@ function RelatedProject({
 }: Extract<CaseBlock, { type: "related-project" }>) {
   return (
     <Container className="related-project">
-      <p>Связанный кейс</p>
+      <p>Смотрите также</p>
       <h2>{project}</h2>
       <p>{explanation}</p>
       <a href={href}>
@@ -147,7 +147,7 @@ export function NextProject({ next }: { next?: NextProject }) {
     <>
       <span>
         <small>
-          {next.comingSoon ? "Следующий кейс · скоро" : "Следующий кейс"}
+          {next.comingSoon ? "Продолжение · скоро" : "Далее"}
         </small>
         {next.title}
       </span>
