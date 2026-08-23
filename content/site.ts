@@ -3,7 +3,7 @@ import type { NavigationItem } from "@/types/content";
 export const site = {
   name: "Alexandr Karbyshev",
   monogram: "ALEXANDR KARBYSHEV",
-  role: "Product designer",
+  role: "Product Designer · E-commerce & complex digital products",
   city: "Almaty, Kazakhstan",
   email: "alexandrkarb@gmail.com",
   telegram: "https://t.me/ntrglcrn",
@@ -25,8 +25,8 @@ export const site = {
     { label: "Contact", href: "#contact" },
   ] satisfies NavigationItem[],
   seo: {
-    title: "Alexandr Karbyshev — Product Designer",
+    title: "Alexandr Karbyshev — Senior Product Designer",
     description:
-      "Independent product designer shaping clear commerce experiences and scalable design systems.",
+      "Product designer focused on e-commerce, complex digital products, and scalable design systems.",
   },
 } as const;
