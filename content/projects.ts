@@ -232,7 +232,7 @@ export const projects: Project[] = [
         project: "Commerce CMS",
         href: "/work/product-attribute-management",
         explanation:
-          "Дизайн-система выросла из задач Commerce CMS и стала общей опорой для её внутренних интерфейсов.",
+          "Чтобы все модули оставались единообразными, параллельно была разработана дизайн-система.",
         cta: "О Commerce CMS",
       },
       {
