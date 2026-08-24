@@ -6,9 +6,9 @@
   --muted: #686762;
   --surface: #e4e0d6;
   --border: rgba(17, 17, 17, 0.2);
-  --accent: #ee1616;
+  --accent: #FF3500;
   --accent-foreground: #ffffff;
-  --page-gutter: 4.1667vw;
+  --page-gutter: 4vw;
   --section-space: clamp(6rem, 13vw, 13rem);
 }
 

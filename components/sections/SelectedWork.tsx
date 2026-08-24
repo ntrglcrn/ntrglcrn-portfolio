@@ -47,7 +47,7 @@ export function SelectedWork() {
                 </div>
                 <a className="project__cta" href={`/work/${project.slug}`}>
                   {home.work.projectCta}
-                  <span aria-hidden="true">↗</span>
+                  <span aria-hidden="true">→</span>
                 </a>
               </RevealText>
             </article>

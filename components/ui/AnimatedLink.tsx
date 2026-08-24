@@ -9,7 +9,7 @@ export function AnimatedLink({
   return (
     <a className={cn("animated-link", className)} {...props}>
       <span>{children}</span>
-      <span aria-hidden="true">↗</span>
+      <span aria-hidden="true">→</span>
     </a>
   );
 }
