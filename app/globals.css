@@ -8,7 +8,7 @@
   --border: rgba(17, 17, 17, 0.2);
   --accent: #FF3500;
   --accent-foreground: #ffffff;
-  --page-gutter: 4.1667vw;
+  --page-gutter: 4vw;
   --section-space: clamp(6rem, 13vw, 13rem);
 }
 
