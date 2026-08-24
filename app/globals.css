@@ -550,7 +550,6 @@ button:focus-visible {
 }
 .product-map .case-media {
   margin-bottom: clamp(2rem, 5vw, 5rem);
-  opacity: 0.72;
 }
 .product-map ul,
 .case-structure ol {
