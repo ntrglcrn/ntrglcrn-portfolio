@@ -12,16 +12,6 @@
   --section-space: clamp(6rem, 13vw, 13rem);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-muted: var(--muted);
-  --color-surface: var(--surface);
-  --color-accent: var(--accent);
-  --font-sans: var(--font-geist-sans);
-  --font-serif: var(--font-instrument-serif);
-}
-
 * {
   box-sizing: border-box;
 }
